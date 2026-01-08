@@ -1,4 +1,4 @@
-# INFFINITE-GREENS
+# INFINITE-GREENS
 
 <!DOCTYPE html>
 <html lang="en">
